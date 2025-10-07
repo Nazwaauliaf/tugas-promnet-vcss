@@ -7,6 +7,7 @@ h1 {
     color:rgb(104, 129, 161);
     font-family:Georgia, 'Times New Roman', Times, serif;
     font-size: 50px;
+    box-shadow: 0 3px 15px rgb(87, 103, 85);
     text-align: center;
 }
 .pengertian {
@@ -15,8 +16,9 @@ h1 {
     background-color:darkgray;
     padding: 10px;
     border-radius: 50px;
+    box-shadow: 0 3px 15px rgb(87, 103, 85);
     margin: 20px 20px;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-family: 'Times New Roman', Times, serif;
 }
 .fungsi {
     text-align: center;
@@ -24,15 +26,17 @@ h1 {
     background-color:darkgray;
     padding: 10px;
     border-radius: 50px;
+    box-shadow: 0 3px 15px rgb(87, 103, 85);
     margin: 20px 20px;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-family: 'Times New Roman', Times, serif;
 }
 .jenis{
     text-align: center;
-    color: rgb(87, 80, 80);
+    color: rgb(55, 36, 36);
     background-color:darkgray;
     padding: 10px;
     border-radius: 50px;
+    box-shadow: 0 3px 15px rgb(87, 103, 85);
     margin: 20px 20px;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-family: 'Times New Roman', Times, serif;
 }
