@@ -1,0 +1,38 @@
+body {
+    text-align: center;
+    margin: 0;
+    background-color: #c19696;
+}
+h1 {
+    color:rgb(104, 129, 161);
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 50px;
+    text-align: center;
+}
+.pengertian {
+    text-align: center;
+    color: rgb(55, 36, 36);
+    background-color:darkgray;
+    padding: 10px;
+    border-radius: 50px;
+    margin: 20px 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.fungsi {
+    text-align: center;
+    color: rgb(55, 36, 36);
+    background-color:darkgray;
+    padding: 10px;
+    border-radius: 50px;
+    margin: 20px 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.jenis{
+    text-align: center;
+    color: rgb(87, 80, 80);
+    background-color:darkgray;
+    padding: 10px;
+    border-radius: 50px;
+    margin: 20px 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
